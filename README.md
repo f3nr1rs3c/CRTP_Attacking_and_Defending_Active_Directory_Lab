@@ -352,6 +352,7 @@ Tam 44 sayfalık profesyonel rapor (executive summary, metodoloji, komut/çıkt�
 - `Active_Directory_Penetration_Testing_Raporu.pdf`
 
 **Hazırlayan:** Doğukan Talha İspirli — Offensive Security Engineer
+
 **Sınıflandırma:** Confidential (lab engagement) · **Sürüm:** v1.0
 
 ---
