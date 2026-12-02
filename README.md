@@ -1,4 +1,8 @@
-# CRTP — Attacking & Defending Active Directory Lab Çözümü
+<img width="1672" height="941" alt="CRTP BANNER" src="https://github.com/user-attachments/assets/19f69e98-4cbd-4321-a319-bb1c3d637e48" />
+
+
+# CRTP — Attacking & Defending Active Directory Lab Raporu
+
 
 > Çok ormanlı / çok domainli bir Active Directory ortamının uçtan uca penetration test'i. Tek bir düşük yetkili kullanıcıdan (`dcorp\student89`) başlayıp **üç ayrı AD forest'ın** tamamen ele geçirilmesiyle sonuçlanıyor.
 
